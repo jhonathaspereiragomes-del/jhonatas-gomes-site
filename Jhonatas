@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dr. Jhonatas Gomes — Psicanalista</title>
+  <meta name="description" content="Atendimento psicanalítico online com Dr. Jhonatas Gomes. Pacote de 30 sessões por R$ 300,00.">
+  <style>
+    :root{--bg:#f7f7fb;--card:#ffffff;--accent:#2b6cb0;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;background:var(--bg);color:#111}
+    .container{max-width:980px;margin:36px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,#2b6cb0,#63b3ed);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+    h1{margin:0;font-size:20px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    nav a{color:var(--accent);text-decoration:none;margin-left:14px;font-weight:600}
+
+    main{margin-top:28px;display:grid;grid-template-columns:1fr 320px;gap:24px}
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+
+    .hero h2{margin:0 0 8px;font-size:28px}
+    .hero p{margin:0 0 14px;color:var(--muted);line-height:1.5}
+    .price{display:inline-block;background:#eef2ff;padding:10px 14px;border-radius:10px;font-weight:700;color:#2c5282}
+
+    .benefits{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+    .benefit{display:flex;gap:12px;align-items:flex-start}
+    .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);margin-top:6px}
+
+    .cta{display:flex;gap:10px;margin-top:18px}
+    .btn{padding:12px 16px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+    .btn-primary{background:var(--accent);color:white}
+    .btn-outline{background:transparent;border:2px solid var(--accent);color:var(--accent)}
+
+    aside .package{display:flex;flex-direction:column;gap:10px}
+    .package .price-big{font-size:24px;font-weight:800}
+    .small{color:var(--muted);font-size:14px}
+
+    form.contact{display:flex;flex-direction:column;gap:10px}
+    input,textarea{padding:10px;border-radius:8px;border:1px solid #e6e9ef;font-size:14px}
+    textarea{min-height:100px;resize:vertical}
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:13px}
+
+    @media (max-width:880px){main{grid-template-columns:1fr;}
+      .logo{width:52px;height:52px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">JG</div>
+        <div>
+          <h1>Dr. Jhonatas Gomes</h1>
+          <p class="lead">Psicanalista — atendimento online</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#servicos">Serviços</a>
+        <a href="#pacote">Pacote</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <div class="card hero">
+          <h2>Atendimento psicanalítico online</h2>
+          <p>Atendimento individual com foco em temas clínicos, relacionais e existenciais. Consulta segura, confidencial e com metodologia psicanalítica.</p>
+
+          <div class="benefits">
+            <div class="benefit"><div class="dot"></div><div><strong>Formato:</strong> sessões por videoconferência</div></div>
+            <div class="benefit"><div class="dot"></div><div><strong>Duração:</strong> 50 minutos por sessão</div></div>
+            <div class="benefit"><div class="dot"></div><div><strong>Confidencialidade:</strong> sigilo profissional assegurado</div></div>
+          </div>
+
+          <div class="cta">
+            <span class="price">Pacote 30 sessões — R$ 300,00</span>
+            <button class="btn btn-primary" onclick="document.getElementById('contato-link').scrollIntoView({behavior:'smooth'})">Agendar</button>
+            <a class="btn btn-outline" href="https://instagram.com/psi.jhonatas_gomes" target="_blank" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+
+        <div id="servicos" class="card" style="margin-top:18px">
+          <h3>Como trabalho</h3>
+          <p class="small">A escuta psicanalítica privilegia o atravessamento pelo inconsciente, interpretação e construção de sentido. Trabalho com pacientes adolescentes e adultos.</p>
+
+          <h4 style="margin-top:12px">Indicações</h4>
+          <ul>
+            <li>Ansiedade, depressão e sofrimento emocional</li>
+            <li>Conflitos relacionais e familiares</li>
+            <li>Processos de luto, culpa e culpa moral</li>
+          </ul>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card package">
+          <div>
+            <div class="small">Oferta</div>
+            <div class="price-big">30 sessões</div>
+            <div class="small">Valor do pacote</div>
+            <div style="font-size:18px;font-weight:800;margin-top:6px">R$ 300,00</div>
+          </div>
+
+          <div style="margin-top:10px" class="small">Forma de pagamento: a combinar. Uma sessão equivalente a R$ 10,00 no pacote.</div>
+
+          <div style="margin-top:12px">
+            <button class="btn btn-primary" onclick="document.getElementById('contato-link').scrollIntoView({behavior:'smooth'})">Quero este pacote</button>
+          </div>
+        </div>
+
+        <div id="contato" class="card" style="margin-top:14px">
+          <h4>Contato</h4>
+          <form class="contact" action="#" onsubmit="event.preventDefault(); alert('Obrigado. Entrarei em contato para confirmar.');">
+            <input type="text" name="nome" placeholder="Seu nome" required>
+            <input type="email" name="email" placeholder="Seu e-mail" required>
+            <textarea name="mensagem" placeholder="Mensagem (opcional)"></textarea>
+            <input id="contato-link" style="display:none">
+            <button class="btn btn-primary" type="submit">Enviar</button>
+          </form>
+          <p class="small" style="margin-top:10px">Siga no Instagram: <a href="https://instagram.com/psi.jhonatas_gomes" target="_blank" rel="noopener noreferrer">@psi.jhonatas_gomes</a></p>
+        </div>
+      </aside>
+
+    </main>
+
+    <footer>
+      <div class="small">Dr. Jhonatas Gomes — Psicanalista • Atendimento online • Todas as informações neste site são para fins informativos.</div>
+    </footer>
+  </div>
+</body>
+</html>
